@@ -6,7 +6,7 @@
 
 Apple Machine Learning Research Model is licensed under the Apple Machine Learning Research Model License Agreement.
 
-[模型许可原文](licenses/SHARP-LICENSE_MODEL) · [Apple 代码许可](licenses/SHARP-LICENSE) · [致谢](licenses/SHARP-ACKNOWLEDGEMENTS) · [第三方组件与源码](THIRD_PARTY_NOTICES.md)
+[模型许可原文](licenses/SHARP-LICENSE_MODEL) · [Apple 代码许可](licenses/SHARP-LICENSE) · [第三方组件与源码](THIRD_PARTY_NOTICES.md)
 
 ## 下载与解压
 

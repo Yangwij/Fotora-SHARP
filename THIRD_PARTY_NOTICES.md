@@ -1,6 +1,6 @@
 # 第三方组件与源码
 
-[Apple SHARP](https://github.com/apple-aiml-research/ml-sharp) 的[代码许可](licenses/SHARP-LICENSE)、[模型许可](licenses/SHARP-LICENSE_MODEL)及[致谢文件](licenses/SHARP-ACKNOWLEDGEMENTS)分别适用。核心包保留原始声明。研究用途的限制不替代各独立软件组件的许可。
+[Apple SHARP](https://github.com/apple-aiml-research/ml-sharp) 的[代码许可](licenses/SHARP-LICENSE)、[模型许可](licenses/SHARP-LICENSE_MODEL)分别适用于代码和模型。SHARP 引用的第三方组件及其许可详见 Apple 随项目提供的[第三方版权声明](licenses/SHARP-ACKNOWLEDGEMENTS)。核心包保留原始文件。研究用途的限制不替代各独立软件组件的许可。
 
 ## 运行依赖
 
